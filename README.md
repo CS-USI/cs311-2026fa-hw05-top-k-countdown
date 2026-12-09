@@ -1,6 +1,6 @@
 # CS311 Homework 5 The Top K Countdown
 
-**Instructor starter:** https://github.com/cwillpinto/cs311-hw05-top-k-countdown  
+**Instructor starter:** https://github.com/CS-USI/cs311-2026fa-hw05-top-k-countdown  
 **Due:** Wednesday, November 4, 2026 at 11:59 PM Central  
 **Task:** [HW5_The_Top_K_Countdown.md](HW5_The_Top_K_Countdown.md)
 
@@ -35,7 +35,7 @@ work to the instructor repository.
 For direct cloning, create an empty repository under your own account first:
 
 ```sh
-git clone https://github.com/cwillpinto/cs311-hw05-top-k-countdown
+git clone https://github.com/CS-USI/cs311-2026fa-hw05-top-k-countdown
 cd cs311-hw05-top-k-countdown
 git remote rename origin upstream
 git remote add origin <your-student-owned-repository-url>
